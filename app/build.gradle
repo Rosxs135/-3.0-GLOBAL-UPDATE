@@ -1,6 +1,20 @@
-plugins { id 'com.android.application' }
+plugins {
+    id 'com.android.application'
+}
+
 android {
- namespace 'ua.haxmat.arena'
- compileSdk 36
- defaultConfig { applicationId 'ua.haxmat.arena'; minSdk 24; targetSdk 36; versionCode 3; versionName '3.0-demo' }
+    namespace 'ua.haxmat.arena'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'ua.haxmat.arena'
+        minSdk 24
+        targetSdk 36
+        versionCode 4
+        versionName '3.1-online'
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.18.0'
 }
