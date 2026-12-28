@@ -45,6 +45,12 @@ public class MainActivity extends Activity {
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
 
+        // HTTP для локального тестового сервера
+        settings.setMixedContentMode(
+            WebSettings.MIXED_CONTENT_ALWAYS_ALLOW
+        );
+
+        // Безопасная загрузка файлов приложения
         settings.setAllowFileAccess(false);
         settings.setAllowFileAccessFromFileURLs(false);
         settings.setAllowUniversalAccessFromFileURLs(false);
