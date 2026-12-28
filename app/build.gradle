@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'ua.haxmat.arena'
+ compileSdk 36
+ defaultConfig { applicationId 'ua.haxmat.arena'; minSdk 24; targetSdk 36; versionCode 3; versionName '3.0-demo' }
+}
